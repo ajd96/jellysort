@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jellysort"
+version = "1.0.0"
+description = "Organise movie files into Jellyfin's 'Name (Year) [tmdbid-12345]' folder format, with TMDB IDs looked up on Wikidata."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Ashleigh Day" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["jellyfin", "tmdb", "movies", "media", "organizer", "wikidata"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+jellysort = "jellysort:run"
+
+[tool.setuptools]
+py-modules = ["jellysort"]
