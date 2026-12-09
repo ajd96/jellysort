@@ -126,7 +126,7 @@ These commands are the same on every OS.
 **Straight from the repository** (needs [git](https://git-scm.com/downloads)):
 
 ```bash
-pipx install git+<repository-url>
+pipx install git+https://github.com/ajd96/jellysort.git
 ```
 
 **Or from a downloaded copy.** Download and unzip the repository, then point
